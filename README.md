@@ -1,5 +1,3 @@
 # Diederick Vermetten
 
-This repository contains my academic CV.
-
-View it online: **[dvermetten.github.io/Dvermetten](https://dvermetten.github.io/Dvermetten/)**
+My academic CV can be found here: **[dvermetten.github.io/Dvermetten](https://dvermetten.github.io/Dvermetten/)**
